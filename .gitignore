@@ -1,0 +1,13 @@
+node_modules/
+.expo/
+dist/
+npm-debug.log
+*.jks
+*.p8
+*.p12
+*.key
+*.mobileprovision
+*.otf
+*.ttf
+.env
+.DS_Store
